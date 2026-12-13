@@ -242,6 +242,11 @@ section{position:relative;z-index:1}
 
 /* ===== コンセプト（縁側の絵） ===== */
 .concept{padding:7rem 0}
+@media(min-width:821px){
+  .hero{padding-bottom:3rem}
+  .hero-content{min-height:calc(100vh - 11rem)}
+  .concept{padding-top:0}
+}
 .concept-grid{
   display:grid;grid-template-columns:1fr 1fr;
   gap:4rem;align-items:center;
